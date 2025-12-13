@@ -1,8 +1,98 @@
 {
   "1": {
-    "name": "Story of a Broken Phone",
-    "author": "Vinu",
-    "publication_date": "01-12-2025",
+    "name": "The Hobbit",
+    "author": "J.R.R. Tolkien",
+    "publication_date": "1937-09-21",
+    "category": "Book"
+  },
+  "2": {
+    "name": "The Fellowship of the Ring",
+    "author": "J.J.R. TolKien",
+    "publication_date": "1954-07-29",
+    "category": "Book"
+  },
+  "3": {
+    "name": "The Two Towers",
+    "author": "J.R.R. Tolkien",
+    "publication_date": "1954",
+    "category": "Book"
+  },
+  "4": {
+    "name": "The Jungle Book",
+    "author": "Rudyard Kipling",
+    "publication_date": "1894",
+    "category": "Book"
+  },
+  "5": {
+    "name": "Anne of Green Gables",
+    "author": "L.M. Montgomery",
+    "publication_date": "1908",
+    "category": "Book"
+  },
+  "6": {
+    "name": "The Chronicles of Narniya",
+    "author": "C.S. Lewis",
+    "publication_date": "1950",
+    "category": "Book"
+  },
+  "7": {
+    "name": "Pinocchio",
+    "author": "Carlo Collodi",
+    "publication_date": "1883",
+    "category": "Book"
+  },
+  "8": {
+    "name": "Heidi",
+    "author": "Johanna Spyry",
+    "publication_date": "1881",
+    "category": "Book"
+  },
+  "9": {
+    "name": "The Cat in the Hat",
+    "author": "Dr. Seuss",
+    "publication_date": "1957",
+    "category": "Book"
+  },
+  "10": {
+    "name": "The Ugly Duckling",
+    "author": "Hans Christian Andresen",
+    "publication_date": "1843",
+    "category": "Book"
+  },
+  "11": {
+    "name": "The Wizard of Oz",
+    "author": "L. Frank Baum",
+    "publication_date": "1900",
+    "category": "Book"
+  },
+  "12": {
+    "name": "The Adventure of Sherlock Holmes",
+    "author": "Arthur Conan Doyle",
+    "publication_date": "1892",
+    "category": "Book"
+  },
+  "13": {
+    "name": "Mangudi Days",
+    "author": "R.K. Narayan",
+    "publication_date": "1943",
+    "category": "Book"
+  },
+  "14": {
+    "name": "Wings of Fire",
+    "author": "A.P.J. Abdul Kalam",
+    "publication_date": "1999",
+    "category": "Book"
+  },
+  "15": {
+    "name": "Becoming",
+    "author": "Michelle Obama",
+    "publication_date": "2018",
+    "category": "Book"
+  },
+  "16": {
+    "name": "The Girl on the Train",
+    "author": "Paula Hawkins",
+    "publication_date": "2015",
     "category": "Book"
   }
 }
