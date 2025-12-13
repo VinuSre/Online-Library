@@ -4,7 +4,7 @@ import Gui
 
 
 class DummyResponse:
-    def _init_(self, json_data, status_code=200):
+    def __init__(self, json_data, status_code=200):
         self._json = json_data
         self.status_code = status_code
 
@@ -29,7 +29,8 @@ def test_refresh_list_updates_listbox(monkeypatch):
 
     root = tk.Tk()
     root.withdraw()  # do not show window
-    app = Gui.LibraryApp(root)
+    app = Gui.LibraryApp(root, autoload=False)
+    app.load_all()
 
     # after load_all, listbox should have 2 items
     assert app.listbox.size() == 2

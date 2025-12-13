@@ -5,7 +5,7 @@ import requests
 BASE_URL = "http://127.0.0.1:5000"
 
 class LibraryApp:
-    def __init__(self, root):
+    def __init__(self, root, autoload=True):
         self.root = root
         root.title("Online Library")
 
@@ -55,7 +55,8 @@ class LibraryApp:
         tk.Button(bottom, text="Delete selected", command=self.delete_selected).pack(side="left", padx=5)
 
         self.items = []  # list of dicts from backend
-        self.load_all()
+        if autoload:
+            self.load_all()
 
     def load_all(self):
         try:
